@@ -1,0 +1,137 @@
+BD2 Mobile Repacker — License & Terms of Use
+
+[Summary / 요약]
+
+English
+  Program : (c) 2026 Luvencia-dev — All rights reserved. Personal, non-commercial use only.
+            No redistribution, no distribution of modified versions, and no selling.
+            Sharing a link to the official repository is allowed.
+  Game    : The name, artwork, characters, and trademarks of Brown Dust 2 belong to
+            NEOWIZ / GAMFSN. This program is unofficial and not affiliated with them.
+            The download contains no game artwork or game files.
+
+한국어
+  프로그램 : (c) 2026 Luvencia-dev — All rights reserved. 개인적 · 비상업적 사용만 허용.
+             재배포 · 수정본 배포 · 판매 금지. 공식 저장소 링크 공유는 허용합니다.
+  게임     : 브라운더스트2(Brown Dust 2)의 이름 · 그림 · 캐릭터 · 상표는 NEOWIZ / GAMFSN 에
+             귀속됩니다. 비공식 도구이며 게임사와 무관하고, 배포 파일에는 게임 그림이나
+             게임 파일이 들어 있지 않습니다.
+
+Full terms are provided below in [English] and [한국어].
+If translations differ, the Korean text prevails.
+전체 조건은 아래 [English] 및 [한국어] 전문을 참고하세요. 번역 사이에 차이가 있으면 한국어가 기준입니다.
+
+==============================================================================================
+
+[English]
+
+1. Permission
+   You may download and use this software for your own personal, non-commercial use.
+
+2. Prohibited Uses
+   Without prior written permission from the copyright holder, you may NOT redistribute this
+   software or any part of it (including re-uploading the zip or its files elsewhere),
+   distribute modified versions, or sell or use it commercially. Sharing a link to the
+   official repository is welcome.
+
+3. Acceptance
+   By installing or using this software, you agree to all of these terms.
+   If you do not agree, do not install or use it.
+
+4. No Warranty
+   This software is provided "AS IS", without warranty of any kind, express or implied,
+   including as to proper operation, safety, or fitness for a particular purpose.
+   This is an unofficial tool and is not affiliated with, endorsed by, or supported by
+   NEOWIZ or GAMFSN. It changes game files stored on your phone; as an external tool, it may
+   not be in line with the game's Terms of Service. Please use it at your own discretion.
+
+5. No Liability
+   You use this software at your own discretion and responsibility. In no event shall the
+   author be liable for any claim, damages, or other liability arising from its use
+   (including problems with your account, game data, phone, or computer), and the author
+   provides no compensation of any kind.
+
+6. No Support & Discontinuation
+   Updates, support, and distribution may be changed or stopped at any time without notice
+   depending on the developer's circumstances. Features may also be removed or distribution
+   discontinued upon request from the game company. Bug fixes, answers to questions, and
+   support for future game updates are not promised. A game update may stop part or all of
+   this software from working at any time.
+
+7. Official Source & Third-Party Files
+   The only official download is the Releases page of the official repository
+   (https://github.com/Luvencia-dev/BD2-Mobile-Repacker/releases).
+   The author is not responsible for files obtained anywhere else (including re-uploaded or
+   modified copies), nor for mod files made by other people, which are separate from this
+   software.
+
+8. Privacy
+   This software does not connect to the internet (the game's servers included), sends no
+   information to the author, and collects no personal data. It talks only to the phone you
+   connect by USB.
+
+9. Scope & Changes
+   These terms apply to the fullest extent permitted by applicable law. They may change
+   without notice; the latest version in the official repository applies. If translations
+   differ, the Korean text prevails.
+
+10. Third Parties
+    "Brown Dust 2", its name, artwork, characters, and trademarks belong to their respective
+    owners (NEOWIZ / GAMFSN). This software contains no game artwork or game files.
+    The libraries shipped with it (Python, Tcl/Tk, UnityPy, Pillow, lz4, astc-encoder,
+    etcpak and others) keep their own licenses, found in the LICENSES folder.
+    Google's adb (Android SDK Platform-Tools) is not included and is subject to its own terms.
+
+==============================================================================================
+
+[한국어]
+
+1. 허용
+   이 소프트웨어를 받아 개인적 · 비상업적으로 사용할 수 있습니다.
+
+2. 금지
+   저작권자의 사전 서면 허락 없이 이 소프트웨어 또는 그 일부를 재배포(zip 이나 파일을
+   다른 곳에 다시 올리는 것 포함)하거나, 수정한 판을 배포하거나, 판매 · 상업적으로 이용할
+   수 없습니다. 공식 저장소 링크 공유는 환영합니다.
+
+3. 동의
+   이 소프트웨어를 설치하거나 사용하면 이 조건 전부에 동의한 것으로 봅니다.
+   동의하지 않으면 설치하거나 사용하지 마세요.
+
+4. 보증 없음
+   이 소프트웨어는 명시적이든 묵시적이든 어떤 보증(정상 동작 · 안전성 · 특정 목적에
+   맞음 등)도 없이 "있는 그대로" 제공됩니다. 비공식 도구이며 NEOWIZ · GAMFSN 과 관계가
+   없고 승인 · 지원을 받지 않습니다. 폰에 저장된 게임 파일을 바꾸는 외부 도구인 만큼
+   게임 이용약관과 맞지 않을 수 있으니 사용은 본인 판단으로 해 주세요.
+
+5. 책임 없음
+   이 소프트웨어는 본인 판단과 책임으로 사용합니다. 사용으로 생긴 문제(계정 · 게임 자료 ·
+   폰 · 컴퓨터 등)에 대해 만든 사람은 어떤 청구 · 손해 · 책임도 지지 않으며 어떤 보상도
+   하지 않습니다.
+
+6. 지원 없음 · 배포 중단
+   개발자의 사정에 따라 업데이트 · 지원 · 배포는 언제든 예고 없이 변경되거나 중단될 수
+   있으며, 게임사의 요청이 있을 경우 기능이 제거되거나 배포가 중단될 수 있습니다.
+   버그 수정 · 문의 답변 · 다음 게임 업데이트 대응도 약속하지 않습니다.
+   게임 업데이트로 이 소프트웨어의 일부 또는 전체가 언제든 동작하지 않을 수 있습니다.
+
+7. 공식 배포처 · 다른 사람의 파일
+   공식 배포처는 공식 저장소의 Releases 하나뿐입니다
+   (https://github.com/Luvencia-dev/BD2-Mobile-Repacker/releases).
+   다른 곳에서 받은 파일(다시 올린 것 · 고친 판 포함)과, 이 소프트웨어와 별개인 다른
+   사람이 만든 모드 파일에 대해서는 책임지지 않습니다.
+
+8. 개인 정보
+   이 소프트웨어는 인터넷(게임 서버 포함)에 접속하지 않고, 만든 사람에게 정보를 보내지
+   않으며, 개인 정보를 모으지 않습니다. USB 로 연결한 폰과만 주고받습니다.
+
+9. 적용 범위 · 변경
+   이 조건은 관련 법이 허용하는 가장 넓은 범위까지 적용됩니다. 예고 없이 바뀔 수 있으며,
+   공식 저장소의 최신 판이 기준입니다. 번역 사이에 차이가 있으면 한국어가 기준입니다.
+
+10. 제3자
+    "브라운더스트2(Brown Dust 2)"의 이름 · 그림 · 캐릭터 · 상표는 각 권리자
+    (NEOWIZ / GAMFSN)의 것입니다. 이 소프트웨어에는 게임 그림이나 게임 파일이 들어 있지
+    않습니다. 함께 든 라이브러리(Python · Tcl/Tk · UnityPy · Pillow · lz4 · astc-encoder ·
+    etcpak 등)는 각자의 라이선스를 따르며, 고지는 LICENSES 폴더에 있습니다.
+    구글 adb(Android SDK Platform-Tools)는 들어 있지 않으며 구글의 조건을 따릅니다.
