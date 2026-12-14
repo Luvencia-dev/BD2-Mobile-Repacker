@@ -54,9 +54,10 @@ PC 에서 쓰는 브라운더스트2 Spine 모드를 **안드로이드 폰**의 
 자세한 사용법은 ZIP 안의 `README.txt` 에 있습니다.
 
 ### 업데이트 · 제거
-- **업데이트:** 쓰던 판으로 **모드 끄기**를 한 뒤, 새 ZIP 을 풀어 **모드 적용**을 누릅니다.\
+- **업데이트:** 쓰던 판에서 '모드를 끌 때 폰에 모드 파일을' **지우기**를 고르고 **모드 끄기**를 한 뒤, 새 ZIP 을 풀어 **모드 적용**을 누릅니다.\
   게임이 업데이트되면 바뀐 파일의 모드는 꺼집니다('N개 다시 적용 필요'). 그때는 **모드 적용**을 한 번 더 누르세요.
-- **제거:** **모드 끄기**로 폰을 게임 원본으로 되돌린 뒤 프로그램 폴더를 지웁니다.\
+- **제거:** '모드를 끌 때 폰에 모드 파일을' **지우기**를 고르고 **모드 끄기**로 폰을 게임 원본으로 되돌린 뒤 프로그램 폴더를 지웁니다.\
+  *(처음 값인 **남겨 두기**로 껐다면 **남긴 모드 파일 지우기**를 한 번 눌러 폰에 남은 모드 파일을 지워 주세요)*\
   PC 작업 파일은 프로그램 폴더 안 `data` 폴더에만 있습니다.
 
 ### 문의
@@ -98,9 +99,9 @@ By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 
 | Button | What it does |
 |---|---|
-| **Apply Mods** | Converts the mods in your PC mods folder to the phone's game files and puts them in · later runs redo only changed mods |
-| **Turn Mods Off (original game)** | Takes every mod out and restores the original files · mod files can be kept on the phone or removed |
-| **Turn Mods Back On** | Turns kept mod files back on right away, with no preparation |
+| **Apply Mods** (모드 적용) | Converts the mods in your PC mods folder to the phone's game files and puts them in · later runs redo only changed mods |
+| **Turn Mods Off** (모드 끄기 (게임 원본으로)) | Takes every mod out and restores the original files · mod files can be kept on the phone or removed |
+| **Turn Mods Back On** (모드 다시 켜기) | Turns kept mod files back on right away, with no preparation |
 | **Version · phone choice** | Pick the Google Play or ONE store version when a phone has both, or a phone when several are connected |
 
 - A portable ZIP, no installation (Windows 10 · 11, 64-bit).
@@ -108,7 +109,7 @@ By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 - Your PC mods folder is only read, never changed.
 - Only Spine 4.2 mods go in (others, such as 4.1, are listed under 'Skipped mods' with the reason). Voice files in mods are not put in.
 
-The program window is in Korean only for now.
+The program window is in Korean only for now; Korean button names are given in brackets.
 
 ### What you need
 1. A Windows 10 · 11 (64-bit) PC
@@ -129,9 +130,10 @@ If a window says the C++ runtime is needed, use its button to open Microsoft's o
 Full instructions (Korean) are in `README.txt` inside the ZIP.
 
 ### Update · Uninstall
-- **Update:** Run **Turn Mods Off** with the version you have, unzip the new ZIP, then press **Apply Mods**.\
+- **Update:** In the version you have, choose **지우기** (remove) for the mod files and run **Turn Mods Off**, then unzip the new ZIP and press **Apply Mods**.\
   After a game update, mods in changed files are switched off ('N need re-applying'); press **Apply Mods** once more.
-- **Uninstall:** Use **Turn Mods Off** to restore the phone's original game files, then delete the program folder.\
+- **Uninstall:** Choose **지우기** (remove) for the mod files and use **Turn Mods Off** to restore the phone's original game files, then delete the program folder.\
+  *(If you turned mods off with the default **남겨 두기** (keep), press **남긴 모드 파일 지우기** (remove kept mod files) once to clear them from the phone.)*\
   The PC work files live only in the `data` folder inside the program folder.
 
 ### Contact
