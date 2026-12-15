@@ -45,7 +45,7 @@ PC 에서 쓰는 브라운더스트2 Spine 모드를 **안드로이드 폰**의 
 ### 설치 · 실행
 1. [Releases](https://github.com/Luvencia-dev/BD2-Mobile-Repacker/releases/latest) 에서 `BD2_Mobile_Repacker_….zip` 을 받습니다.
 2. ZIP 을 마우스 오른쪽 단추로 누름 → **속성** → 아래쪽 **차단 해제**에 체크 → 확인.
-3. 바탕 화면이나 문서 폴더에 풉니다.\
+3. 바탕 화면 · 다운로드 · 문서 폴더 등 원하는 곳에 풉니다.\
    *('C:\Program Files' 같은 곳에 풀면 작업 파일을 만들 수 없어 켜지지 않습니다)*
 4. 풀린 폴더의 `BD2 Mobile Repacker.bat` 을 더블클릭합니다.
 5. 창이 **1 폰 연결 → 2 모드 폴더 → 3 모드 적용** 순서로 안내합니다.
@@ -121,7 +121,7 @@ The program window is in Korean only for now; Korean button names are given in b
 ### Install · run
 1. Download `BD2_Mobile_Repacker_….zip` from [Releases](https://github.com/Luvencia-dev/BD2-Mobile-Repacker/releases/latest).
 2. Right-click the ZIP → **Properties** → tick **Unblock** at the bottom → OK.
-3. Unzip it on the Desktop or in Documents.\
+3. Unzip it wherever you like, such as the Desktop, Downloads or Documents.\
    *(In a place such as 'C:\Program Files' it cannot create its work files and will not start.)*
 4. Double-click `BD2 Mobile Repacker.bat` in the unzipped folder.
 5. The window guides you through **1 Phone → 2 Mods folder → 3 Apply mods**.
