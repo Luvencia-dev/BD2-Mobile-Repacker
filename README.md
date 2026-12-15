@@ -19,7 +19,7 @@ PC 에서 쓰는 브라운더스트2 Spine 모드를 **안드로이드 폰**의 
 설치하면 아래 [안내 · 면책](#disclaimer-ko)에 동의한 것으로 봅니다.
 
 **최근 변경** — [자세히](https://github.com/Luvencia-dev/BD2-Mobile-Repacker/releases/latest)
-- **v1.0.0 (베타):** 첫 공개
+- **v1.0.1 (베타):** 경로 관련 문제 대응
 
 ### 주요 기능
 
@@ -93,7 +93,7 @@ An unofficial fan-made tool, not affiliated with the game company.\
 By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 
 **Recent changes** — [details](https://github.com/Luvencia-dev/BD2-Mobile-Repacker/releases/latest)
-- **v1.0.0 (Beta):** First release
+- **v1.0.1 (Beta):** Fixed a path-related issue
 
 ### Features
 
