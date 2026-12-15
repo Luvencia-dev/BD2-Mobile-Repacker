@@ -54,7 +54,7 @@ PC 에서 쓰는 브라운더스트2 Spine 모드를 **안드로이드 폰**의 
 자세한 사용법은 ZIP 안의 `README.txt` 에 있습니다.
 
 ### 업데이트 · 제거
-- **업데이트:** 쓰던 판에서 '모드를 끌 때 폰에 모드 파일을' **지우기**를 고르고 **모드 끄기**를 한 뒤, 새 ZIP 을 풀어 **모드 적용**을 누릅니다.\
+- **업데이트:** 새 ZIP 을 풀고 모드 폴더를 지정한 뒤 **모드 적용**을 누릅니다(쓰던 판에서 모드를 끄지 않아도 됩니다).\
   게임이 업데이트되면 바뀐 파일의 모드는 꺼집니다('N개 다시 적용 필요'). 그때는 **모드 적용**을 한 번 더 누르세요.
 - **제거:** '모드를 끌 때 폰에 모드 파일을' **지우기**를 고르고 **모드 끄기**로 폰을 게임 원본으로 되돌린 뒤 프로그램 폴더를 지웁니다.\
   *(처음 값인 **남겨 두기**로 껐다면 **남긴 모드 파일 지우기**를 한 번 눌러 폰에 남은 모드 파일을 지워 주세요)*\
@@ -130,7 +130,7 @@ If a window says the C++ runtime is needed, use its button to open Microsoft's o
 Full instructions (Korean) are in `README.txt` inside the ZIP.
 
 ### Update · Uninstall
-- **Update:** In the version you have, choose **지우기** (remove) for the mod files and run **Turn Mods Off**, then unzip the new ZIP and press **Apply Mods**.\
+- **Update:** Unzip the new ZIP, choose your mods folder and press **Apply Mods** (no need to turn mods off in the old version first).\
   After a game update, mods in changed files are switched off ('N need re-applying'); press **Apply Mods** once more.
 - **Uninstall:** Choose **지우기** (remove) for the mod files and use **Turn Mods Off** to restore the phone's original game files, then delete the program folder.\
   *(If you turned mods off with the default **남겨 두기** (keep), press **남긴 모드 파일 지우기** (remove kept mod files) once to clear them from the phone.)*\
