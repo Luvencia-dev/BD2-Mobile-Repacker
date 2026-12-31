@@ -19,7 +19,7 @@ PC 에서 쓰는 브라운더스트2 Spine 모드를 **안드로이드 폰**의 
 설치하면 아래 [안내 · 면책](#disclaimer-ko)에 동의한 것으로 봅니다.
 
 **최근 변경** — [자세히](https://github.com/Luvencia-dev/BD2-Mobile-Repacker/releases/latest)
-- **v1.0.2 (베타):** 원스토어 패치 대응
+- **v1.0.3 (베타):** 12월 31일 업데이트에 대응
 
 ### 주요 기능
 
@@ -33,7 +33,9 @@ PC 에서 쓰는 브라운더스트2 Spine 모드를 **안드로이드 폰**의 
 - 설치가 필요 없는 포터블 ZIP 입니다(윈도우 10 · 11, 64비트).
 - 인터넷(게임 서버 포함)에 접속하지 않습니다. 폰에 받아 둔 게임 파일을 그대로 씁니다.
 - PC 의 모드 폴더는 읽기만 하고 바꾸지 않습니다.
-- Spine 4.2 용 모드만 넣습니다(4.1 용 등은 '건너뛴 모드'에 까닭과 함께 나옵니다). 모드의 음성 파일은 넣지 않습니다.
+- Spine 4.2 용 모드만 넣습니다(4.1 용 등은 '건너뛴 모드'에 까닭과 함께 나옵니다).
+- 모드의 음성 파일과, 새 도구 · 새 단계처럼 PC 에서만 되는 기능은 넣지 않습니다.
+- 스토어 버전에 따라 달라지는 그림(V1 · V2 · V3)이 함께 든 모드는 어느 스토어 버전에서나 V3 그림이 나오게 넣습니다(V1 만 고친 모드는 V1 그림으로).
 
 ### 준비물
 1. 윈도우 10 · 11 (64비트) PC
@@ -53,8 +55,12 @@ PC 에서 쓰는 브라운더스트2 Spine 모드를 **안드로이드 폰**의 
 켤 때 'C++ 런타임이 필요합니다' 창이 뜨면, 창의 버튼으로 마이크로소프트 공식 페이지를 열어 Visual C++ 재배포 패키지 X64 버전을 설치한 뒤 다시 켜 주세요.\
 자세한 사용법은 ZIP 안의 `README.txt` 에 있습니다.
 
+### 모드 더하기 · 빼기
+- **더하기:** **모드 적용**은 지정한 폴더의 모드를 폰에 더합니다. 폴더에 없는 모드는 폰에 그대로 남습니다.
+- **빼기:** PC 의 모드 폴더에서 지운 뒤 **모드 적용**을 누르고, 확인 창에서 **폴더에 없는 모드 빼기**를 고릅니다. 모두 빼려면 **모드 끄기**를 누릅니다.
+
 ### 업데이트 · 제거
-- **업데이트:** 새 ZIP 을 풀고 모드 폴더를 지정한 뒤 **모드 적용**을 누릅니다(쓰던 판에서 모드를 끄지 않아도 됩니다).\
+- **업데이트:** 새 ZIP 을 풀고 모드 폴더를 지정한 뒤 **모드 적용**을 누릅니다(쓰던 버전에서 모드를 끄지 않아도 됩니다).\
   게임이 업데이트되면 바뀐 파일의 모드는 꺼집니다('N개 다시 적용 필요'). 그때는 **모드 적용**을 한 번 더 누르세요.
 - **제거:** '모드를 끌 때 폰에 모드 파일을' **지우기**를 고르고 **모드 끄기**로 폰을 게임 원본으로 되돌린 뒤 프로그램 폴더를 지웁니다.\
   *(처음 값인 **남겨 두기**로 껐다면 **남긴 모드 파일 지우기**를 한 번 눌러 폰에 남은 모드 파일을 지워 주세요)*\
@@ -93,7 +99,7 @@ An unofficial fan-made tool, not affiliated with the game company.\
 By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 
 **Recent changes** — [details](https://github.com/Luvencia-dev/BD2-Mobile-Repacker/releases/latest)
-- **v1.0.2 (Beta):** Updated for the latest ONE store patch
+- **v1.0.3 (Beta):** Updated for the December 31 game update
 
 ### Features
 
@@ -107,7 +113,9 @@ By installing it, you agree to the [Notice & Disclaimer](#disclaimer-en) below.
 - A portable ZIP, no installation (Windows 10 · 11, 64-bit).
 - It does not connect to the internet (the game's servers included); it uses the game files already downloaded on your phone.
 - Your PC mods folder is only read, never changed.
-- Only Spine 4.2 mods go in (others, such as 4.1, are listed under 'Skipped mods' with the reason). Voice files in mods are not put in.
+- Only Spine 4.2 mods go in (others, such as 4.1, are listed under 'Skipped mods' with the reason).
+- Voice files, and features that work only on PC such as new tools or stages, are not put in.
+- Mods that hold the art of several store versions (V1 · V2 · V3) go in so that the V3 art shows on any of them (the V1 art, when only that was changed).
 
 The program window is in Korean only for now; Korean button names are given in brackets.
 
@@ -128,6 +136,10 @@ The program window is in Korean only for now; Korean button names are given in b
 
 If a window says the C++ runtime is needed, use its button to open Microsoft's official page, install the Visual C++ Redistributable X64, and start the program again.\
 Full instructions (Korean) are in `README.txt` inside the ZIP.
+
+### Adding · removing mods
+- **Add:** **Apply Mods** adds the mods in the chosen folder. Mods that are not in it stay on the phone.
+- **Remove:** Delete the mod from your PC mods folder, press **Apply Mods** and choose **폴더에 없는 모드 빼기** (take out mods not in the folder) in the question window. To remove them all, use **Turn Mods Off**.
 
 ### Update · Uninstall
 - **Update:** Unzip the new ZIP, choose your mods folder and press **Apply Mods** (no need to turn mods off in the old version first).\
